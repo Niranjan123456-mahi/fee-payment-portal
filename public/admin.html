@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentor Dashboard - Fee Payment Portal</title>
+  <meta name="description" content="View submissions, download receipts, and manage student fee payment details.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon">C</div>
+        <span>Academy</span>Dashboard
+      </a>
+      <div class="nav-links">
+        <span style="color: var(--text-secondary); font-size: 0.95rem; font-weight: 500;">Role: <strong>Mentor</strong></span>
+        <a href="/logout" id="logoutBtn" class="btn-nav btn-nav-outline" style="border-color: rgba(239, 68, 68, 0.4); color: #f87171;">Logout</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="dashboard-container">
+      
+      <!-- Compact Single-Row Toolbar -->
+      <div class="dashboard-toolbar">
+        <div class="toolbar-title">
+          <h2>Fee Payment Submissions</h2>
+        </div>
+
+        <div class="toolbar-actions">
+          <!-- Search Bar -->
+          <div class="toolbar-search">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="searchInput" class="form-control search-input toolbar-search-input" placeholder="Search by USN or Name...">
+          </div>
+
+          <!-- Download ZIP Button -->
+          <a href="/api/download-all" class="btn btn-sm btn-gold" id="downloadZip">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download ZIP
+          </a>
+
+          <!-- Download Excel Button -->
+          <a href="/api/download-excel" class="btn btn-sm btn-excel" id="downloadExcel">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+            Excel Sheet
+          </a>
+        </div>
+      </div>
+
+      <!-- Stats Bar -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Total Filled</span>
+          <span id="totalCount" class="stat-value">0 / 25</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Authorized Role</span>
+          <span class="stat-value" style="color: var(--text-primary); font-size: 1.5rem; margin-top: 0.25rem;">Mentor Console</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">System Mode</span>
+          <span class="stat-value" style="color: var(--success); font-size: 1.5rem; margin-top: 0.25rem;">Active / Online</span>
+        </div>
+      </div>
+
+      <!-- Main Submissions Table -->
+      <div class="table-responsive">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th style="width: 60px;">#</th>
+              <th>Student Details</th>
+              <th>Transaction ID</th>
+              <th>Uploaded Date</th>
+              <th>College Fee</th>
+              <th>Exam Fee</th>
+            </tr>
+          </thead>
+          <tbody id="studentsTableBody">
+            <!-- Dynamically populated via script.js -->
+            <tr>
+              <td colspan="5" style="text-align: center; padding: 2rem; color: var(--text-secondary);">
+                Loading student records...
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Academy Fee Payment Portal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

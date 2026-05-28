@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Fee Upload - Fee Payment Portal</title>
+  <meta name="description" content="Upload your college fee and semester exam fee payment screenshots.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon">C</div>
+        <span>Academy</span>Portal
+      </a>
+      <div class="nav-links">
+        <a href="/" class="btn-nav btn-nav-outline">Home</a>
+        <a href="/mentor-login" class="btn-nav btn-nav-gold">Mentor Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="form-container">
+      <div class="card">
+        <div class="form-header">
+          <h2>Student Fee Submission</h2>
+          <p>Please enter your details and upload clear screenshots of both your College Fee and Exam Fee receipts.</p>
+        </div>
+
+        <form id="studentUploadForm" enctype="multipart/form-data" novalidate>
+          <div class="form-group">
+            <label for="name">Student Name</label>
+            <input type="text" id="name" name="name" class="form-control" placeholder="e.g. John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="usn">University Seat Number (USN)</label>
+            <input type="text" id="usn" name="usn" class="form-control" placeholder="e.g. 4VV22CS001" style="text-transform: uppercase;" required>
+          </div>
+
+          <div class="form-group">
+            <label for="transactionId">Transaction ID / Reference No.</label>
+            <input type="text" id="transactionId" name="transactionId" class="form-control" placeholder="e.g. TXN12345678" required>
+          </div>
+
+          <div class="form-group">
+            <label>Payment Receipts (Images only)</label>
+            <div class="file-upload-row">
+              
+              <!-- College Fee Dropzone -->
+              <div class="dropzone-container" id="collegeDropzone">
+                <div class="dropzone-icon">🏦</div>
+                <div class="dropzone-text">College Fee Receipt</div>
+                <div class="dropzone-hint">Drag & drop or click</div>
+                <input type="file" id="collegeFee" name="collegeFee" class="file-input" accept="image/*" required>
+                
+                <!-- Preview Overlay -->
+                <div class="preview-container">
+                  <img src="" class="preview-image" alt="College Fee Preview">
+                  <div class="preview-info">
+                    <span class="preview-name">file.png</span>
+                    <button type="button" class="btn-remove-file" title="Remove image">×</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Exam Fee Dropzone -->
+              <div class="dropzone-container" id="examDropzone">
+                <div class="dropzone-icon">📝</div>
+                <div class="dropzone-text">Exam Fee Receipt</div>
+                <div class="dropzone-hint">Drag & drop or click</div>
+                <input type="file" id="examFee" name="examFee" class="file-input" accept="image/*" required>
+                
+                <!-- Preview Overlay -->
+                <div class="preview-container">
+                  <img src="" class="preview-image" alt="Exam Fee Preview">
+                  <div class="preview-info">
+                    <span class="preview-name">file.png</span>
+                    <button type="button" class="btn-remove-file" title="Remove image">×</button>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-gold" style="margin-top: 1.5rem;">
+            Submit Payment Details
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 4px;">
+              <polyline points="9 11 12 14 22 4"></polyline>
+              <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Academy Fee Payment Portal. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

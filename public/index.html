@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fee Payment Upload Portal - College Admin</title>
+  <meta name="description" content="Official college portal for students to upload payment screenshots and mentors to verify receipts.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header>
+    <div class="nav-container">
+      <a href="/" class="logo">
+        <div class="logo-icon">C</div>
+        <span>Academy</span>Portal
+      </a>
+      <div class="nav-links">
+        <a href="/student" class="btn-nav btn-nav-outline">Student Form</a>
+        <a href="/mentor-login" class="btn-nav btn-nav-gold">Mentor Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+      <div class="landing-hero">
+        <h1>Fee Payment Upload Portal</h1>
+        <p>Welcome to the official Academy Fee submission portal. Students can submit their payment details, and mentors can review and verify receipts easily.</p>
+      </div>
+
+      <div class="portal-grid">
+        <!-- Student Card -->
+        <div class="card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/>
+              <path d="M6 6h10"/>
+              <path d="M6 10h10"/>
+            </svg>
+          </div>
+          <h2>Student Portal</h2>
+          <p>Submit your semester exam and college fee receipt details. Ensure you have your USN and Transaction ID ready before uploading screenshots.</p>
+          <a href="/student" class="btn btn-gold">
+            Open Student Form
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 2px;">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mentor Card -->
+        <div class="card">
+          <div class="card-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h2>Mentor Console</h2>
+          <p>Access the mentor dashboard to view uploaded student fee details, filter by USN, search transactions, and download receipts in bulk.</p>
+          <a href="/mentor-login" class="btn btn-outline">
+            Login as Mentor
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-left: 2px;">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Academy Fee Payment Portal. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
